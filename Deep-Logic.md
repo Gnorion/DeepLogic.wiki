@@ -1,11 +1,11 @@
 # DeepLogic
-AionNEXT Deep Logic enables sophisticated intelligent content of Enterprise Application Software.
+Deep Logic enables sophisticated intelligent content of Enterprise Application Software.
 
 Deep Logic is an end-to-end dual AI and Inference engine that provides a complete infrastructure for the development of intelligent content of Enterprise Applications in CD/CI life cycle.
 
 Its best in class, sophisticated and high performance Inference Engine (DL/IE) is capable of processing thousands of rules in three different inferencing scenarios:
 
-forward chaining ; start from the known facts and move forward by applying inference rules to extract more data, and it continues until it reaches to the goal, backward chaining ; starts from the goal, move backward by using inference rules to determine the facts that satisfy the goal. pattern matching ; applying inferencing (rule processing) over the sets of data. In addition, Deep Logic Inference engine is capable of procesing large amount of busines rules in massively parallel scheme over a cluster of computing nodes.
+forward chaining ; start from the known facts and move forward by applying inference rules to extract more data, and it continues until it reaches to the goal, backward chaining ; starts from the goal, move backward by using inference rules to determine the facts that satisfy the goal. pattern matching ; applying inferencing (rule processing) over the sets of data. In addition, Deep Logic Inference engine is capable of processing large amount of business rules in massively parallel scheme over a cluster of computing nodes.
 
 Deep Logic AI Engine (DL/AIE) provides solutions for the following technological challenges:
 
